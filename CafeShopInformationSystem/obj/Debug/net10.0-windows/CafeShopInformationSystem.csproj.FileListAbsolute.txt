@@ -33,3 +33,4 @@ D:\Graphical User Interface\CafeShopInformationSystem\bin\Debug\net10.0-windows\
 D:\Graphical User Interface\CafeShopInformationSystem\bin\Debug\net10.0-windows\ExcelNumberFormat.dll
 D:\Graphical User Interface\CafeShopInformationSystem\bin\Debug\net10.0-windows\RBush.dll
 D:\Graphical User Interface\CafeShopInformationSystem\bin\Debug\net10.0-windows\SixLabors.Fonts.dll
+D:\Graphical User Interface\CafeShopInformationSystem\obj\Debug\net10.0-windows\CafeShopInformationSystem.sourcelink.json

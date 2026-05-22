@@ -91,22 +91,12 @@ public sealed class UserManagementForm : Form
             MultiSelect         = false,
             SelectionMode       = DataGridViewSelectionMode.FullRowSelect,
             AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill,
-            BackgroundColor     = Color.FromArgb(31, 26, 36),
-            BorderStyle         = BorderStyle.None,
             RowHeadersVisible   = false,
             ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing,
             ColumnHeadersHeight = 38,
             RowTemplate         = { Height = 30 }
         };
-        _grid.DefaultCellStyle.BackColor          = Color.FromArgb(31, 26, 36);
-        _grid.DefaultCellStyle.ForeColor          = AppTheme.Ink;
-        _grid.DefaultCellStyle.SelectionBackColor = AppTheme.Berry;
-        _grid.DefaultCellStyle.SelectionForeColor = Color.White;
-        _grid.DefaultCellStyle.Padding            = new Padding(4, 0, 4, 0);
-        _grid.ColumnHeadersDefaultCellStyle.BackColor = AppTheme.Espresso;
-        _grid.ColumnHeadersDefaultCellStyle.ForeColor = AppTheme.Ink;
-        _grid.ColumnHeadersDefaultCellStyle.Font      = AppTheme.HeaderFont(10);
-        _grid.EnableHeadersVisualStyles = false;
+        AppTheme.StyleGrid(_grid);
         _grid.CellClick += Grid_CellClick;
 
         // ── Detail / edit card ───────────────────────────────────────────────
