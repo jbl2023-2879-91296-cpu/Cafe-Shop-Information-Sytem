@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "HTkJZXaH4lU=",
+  "dgSpecHash": "l9VJL0E3268=",
   "success": true,
-  "projectFilePath": "D:\\Graphical User Interface\\CafeShopInformationSystem\\CafeShopInformationSystem.csproj",
+  "projectFilePath": "C:\\Users\\DELL\\Documents\\Cafe Shop Info sytem\\CafeShopInformationSystem\\CafeShopInformationSystem.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\DELL\\.nuget\\packages\\bouncycastle.cryptography\\2.5.1\\bouncycastle.cryptography.2.5.1.nupkg.sha512",
     "C:\\Users\\DELL\\.nuget\\packages\\closedxml\\0.104.2\\closedxml.0.104.2.nupkg.sha512",
