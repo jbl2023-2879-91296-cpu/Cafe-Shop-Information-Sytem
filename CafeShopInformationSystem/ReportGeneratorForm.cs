@@ -76,7 +76,8 @@ public sealed class ReportGeneratorForm : Form
         // ── Grid ──────────────────────────────────────────────────────────────
         Panel gridPanel = new()
         {
-            Location = new Point(36, 244), Size = new Size(1044, 380),
+            Location  = new Point(36, 244),
+            Size      = new Size(1044, 380),
             BackColor = Color.FromArgb(31, 26, 36)
         };
 
@@ -85,18 +86,10 @@ public sealed class ReportGeneratorForm : Form
             Dock = DockStyle.Fill,
             ReadOnly = true, AllowUserToAddRows = false,
             AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill,
-            BackgroundColor = Color.FromArgb(31, 26, 36), BorderStyle = BorderStyle.None,
             RowHeadersVisible = false, ColumnHeadersHeight = 36,
             RowTemplate = { Height = 28 }
         };
-        _grid.DefaultCellStyle.BackColor = Color.FromArgb(31, 26, 36);
-        _grid.DefaultCellStyle.ForeColor = AppTheme.Ink;
-        _grid.DefaultCellStyle.SelectionBackColor = AppTheme.Berry;
-        _grid.DefaultCellStyle.SelectionForeColor = Color.White;
-        _grid.ColumnHeadersDefaultCellStyle.BackColor = AppTheme.Espresso;
-        _grid.ColumnHeadersDefaultCellStyle.ForeColor = AppTheme.Ink;
-        _grid.ColumnHeadersDefaultCellStyle.Font = AppTheme.HeaderFont(10);
-        _grid.EnableHeadersVisualStyles = false;
+        AppTheme.StyleGrid(_grid);
         gridPanel.Controls.Add(_grid);
 
         _summaryLabel = new Label
@@ -308,11 +301,11 @@ public sealed class ReportGeneratorForm : Form
 
                 // Alternate row shading
                 if (r % 2 == 0)
-                    cell.Style.Fill.BackgroundColor = XLColor.FromArgb(31, 26, 36);
+                    cell.Style.Fill.BackgroundColor = XLColor.FromArgb(255, 248, 253);
                 else
-                    cell.Style.Fill.BackgroundColor = XLColor.FromArgb(41, 34, 47);
+                    cell.Style.Fill.BackgroundColor = XLColor.FromArgb(250, 235, 245);
 
-                cell.Style.Font.FontColor = XLColor.FromArgb(255, 228, 240);
+                cell.Style.Font.FontColor = XLColor.FromArgb(40, 20, 50);
             }
         }
 

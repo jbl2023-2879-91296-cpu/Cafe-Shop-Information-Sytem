@@ -135,16 +135,10 @@ public sealed class DailySalesForm : Form
             ReadOnly = true, AllowUserToAddRows = false,
             SelectionMode = DataGridViewSelectionMode.FullRowSelect,
             AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill,
-            BackgroundColor = Color.FromArgb(31, 26, 36), BorderStyle = BorderStyle.None,
             RowHeadersVisible = false, ColumnHeadersHeight = 34,
             RowTemplate = { Height = 28 }
         };
-        _grid.DefaultCellStyle.BackColor = Color.FromArgb(31, 26, 36);
-        _grid.DefaultCellStyle.ForeColor = AppTheme.Ink;
-        _grid.DefaultCellStyle.SelectionBackColor = AppTheme.Berry;
-        _grid.ColumnHeadersDefaultCellStyle.BackColor = AppTheme.Espresso;
-        _grid.ColumnHeadersDefaultCellStyle.ForeColor = AppTheme.Ink;
-        _grid.EnableHeadersVisualStyles = false;
+        AppTheme.StyleGrid(_grid);
 
         gridCard.Controls.AddRange([lHistory, btnRefresh, _grid]);
 

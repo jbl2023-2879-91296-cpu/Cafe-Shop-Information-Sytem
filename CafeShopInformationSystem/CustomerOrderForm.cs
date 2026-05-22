@@ -91,16 +91,10 @@ public sealed class CustomerOrderForm : Form
             ReadOnly = true, AllowUserToAddRows = false,
             SelectionMode = DataGridViewSelectionMode.FullRowSelect,
             AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill,
-            BackgroundColor = Color.FromArgb(31, 26, 36), BorderStyle = BorderStyle.None,
             RowHeadersVisible = false, ColumnHeadersHeight = 34,
             RowTemplate = { Height = 28 }
         };
-        _gridItems.DefaultCellStyle.BackColor = Color.FromArgb(31, 26, 36);
-        _gridItems.DefaultCellStyle.ForeColor = AppTheme.Ink;
-        _gridItems.DefaultCellStyle.SelectionBackColor = AppTheme.Berry;
-        _gridItems.ColumnHeadersDefaultCellStyle.BackColor = AppTheme.Espresso;
-        _gridItems.ColumnHeadersDefaultCellStyle.ForeColor = AppTheme.Ink;
-        _gridItems.EnableHeadersVisualStyles = false;
+        AppTheme.StyleGrid(_gridItems);
         _gridItems.DataSource = _itemsTable;
 
         _lblSubtotal = new Label
